@@ -1,29 +1,33 @@
 {
-  "date": "2026-12-24",
-  "total": 141,
+  "date": "2026-12-25",
+  "total": 137,
   "sections": [
     {
       "name": "Front Page",
       "articles": [
         {
-          "title": "Nissan in talks with Toyota on engine partnership; considering capital investment, Honda's response in focus",
-          "url": "https://www.nikkei.com/paper/20261224M101/MM80000/article/DGXZQOFD22C8D0S6A221C2000000"
+          "title": "Japan Post Bank Opens 30,000 ATM Network to Credit Unions; No Fees During Weekday Business Hours",
+          "url": "https://www.nikkei.com/paper/20261225M101/MM80000/article/DGXZQOUB2339N0T21C26A2000000"
         },
         {
-          "title": "FY2027 budget proposal at 151.7 trillion yen, PM Takaichi announces; new government bonds 39.5 trillion yen",
-          "url": "https://www.nikkei.com/paper/20261224M101/MM80000/article/DGXZQOUA227OZ0S6A221C2000000"
+          "title": "Political Risk of Relying on 'Bonuses'; Prepare for Challenges in the 2030s",
+          "url": "https://www.nikkei.com/paper/20261225M101/MM80000/article/DGXZQOUA1310V0T11C26A2000000"
         },
         {
-          "title": "Largest postwar cut in lower house seats advances; 'reduction of 31 in proportional representation' bill passes, makes it harder to reflect diverse public opinion",
-          "url": "https://www.nikkei.com/paper/20261224M101/MM80000/article/DGXZQOUA22AFW0S6A221C2000000"
+          "title": "Imperial College London Endorses 6.2 Trillion Yen Acquisition Proposal by JT and U.S. Company; Formal Proposal in January",
+          "url": "https://www.nikkei.com/paper/20261225M101/MM80000/article/DGXZQOUC240XP0U6A221C2000000"
         },
         {
-          "title": "Spring and Autumn (Dec. 24) AI's rampage",
-          "url": "https://www.nikkei.com/paper/20261224M101/MM80000/article/DGXZQODK2367I0T21C26A2000000"
+          "title": "JSDF Colonel Dies, Initial Report from Special Defense Inspection; 'Issues in Reports from Both Defense Ministry and JSDF'",
+          "url": "https://www.nikkei.com/paper/20261225M101/MM80000/article/DGXZQOUD2285J0S6A221C2000000"
         },
         {
-          "title": "New Year Economic Discussion; January 22 at Nikkei Hall",
-          "url": "https://www.nikkei.com/paper/20261224M101/MM80000/article/DGXZQODL085820Y6A201C2000000"
+          "title": "NTT to Install Low-Latency Optical Fiber by 2029; Greater Flexibility in Data Center Location",
+          "url": "https://www.nikkei.com/paper/20261225M101/MM80000/article/DGXZQOUC089OU0Y6A201C2000000"
+        },
+        {
+          "title": "Spring Autumn (December 25) A Pistol and Poetry Collection",
+          "url": "https://www.nikkei.com/paper/20261225M101/MM80000/article/DGXZQOCD243ME0U6A221C2000000"
         }
       ]
     },
@@ -31,28 +35,28 @@
       "name": "General News 1",
       "articles": [
         {
-          "title": "Real shareholders now identifiable, easier for companies to engage; Corporate Law revision outline approved",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA10000/article/DGXZQOUA216ET0R21C26A2000000"
+          "title": "Foreign Investors' Japan Stock Purchases Reach 8 Trillion Yen in 2026; Highest Level in 13 Years with Non-AI Support",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA10000/article/DGXZQOUB18BPM0Y6A211C2000000"
         },
         {
-          "title": "Individual bonds easier to buy, purchases OK from 1,000 yen; variable 10-year rate raised",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA10000/article/DGXZQOUA235W10T21C26A2000000"
+          "title": "U.S.-China Trade Truce Extended Six Months to Avoid Confusion; Issues Like Rare Earth Supply Postponed",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA10000/article/DGXZQOGN240GM0U6A221C2000000"
         },
         {
-          "title": "Additional inspections for Hamaoka nuclear plant formally decided; data center surge creates headwinds for power supply",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA10000/article/DGXZQOUA21ADW0R21C26A2000000"
+          "title": "Government Systems to Transition to Quantum-Resistant Encryption; Information Leakage Risk Mitigation Plan Established",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA10000/article/DGXZQOUA2414C0U6A221C2000000"
         },
         {
-          "title": "Growth strategy: 160 trillion yen investment over 5 years; 13 bills to be established in ordinary Diet session",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA10000/article/DGXZQOUA238RZ0T21C26A2000000"
+          "title": "Osaka Metropolitan University Cyber Attack; NEC's Authentication Management Deficiency Suspected as Background; Data Unencrypted",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA10000/article/DGXZQOUF11C0R0R11C26A2000000"
         },
         {
-          "title": "[Editorial] Seat reduction bill passes; can the ruling coalition claim credit for fair election system?",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA10000/article/DGXZQODK234DD0T21C26A2000000"
+          "title": "[Editorial] Digital Euro; Japan Should Leverage Agreement for Financial Innovation",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA10000/article/DGXZQODK23A6X0T21C26A2000000"
         },
         {
-          "title": "[Editorial] US and Israel; both leaders must abandon reliance on military force",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA10000/article/DGXZQOCD237DU0T21C26A2000000"
+          "title": "[Editorial] Long-Term Care Insurance Rate Increase; Accelerate Reforms to Curb Premium Growth",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA10000/article/DGXZQODK223RA0S6A221C2000000"
         }
       ]
     },
@@ -60,24 +64,20 @@
       "name": "General News 2",
       "articles": [
         {
-          "title": "Lower house electoral system needs 'fundamental reform'; experts debate, medium-sized districts also an option",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA20000/article/DGXZQOUA230VC0T21C26A2000000"
+          "title": "Nissan Requests Investment from Two Companies; Toyota Says 'No Plans to Consider,' Honda to Renegotiate",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA20000/article/DGXZQOUC245Q30U6A221C2000000"
         },
         {
-          "title": "Will seat reduction drive 'painful reforms'?; test case is social security reform",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA20000/article/DGXZQOUA230XF0T21C26A2000000"
+          "title": "Auto Parts Imports Increase 70% in Five Years; Chinese Product Influx Behind Toyota-Nissan Alliance Negotiations",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA20000/article/DGXZQOUC157GV0V11C26A2000000"
         },
         {
-          "title": "Local TV station consolidation begins; two Iwate companies to merge as streaming breaks down affiliate walls",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA20000/article/DGXZQOUC230ZI0T21C26A2000000"
+          "title": "39.4 Trillion Yen for Semiconductors; Five-Year Public-Private Investment Plan for 17 Fields; Government Spending at 20%",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA20000/article/DGXZQOUA23C0D0T21C26A2000000"
         },
         {
-          "title": "US and Israel agree to prevent Iranian nuclear development; deny imminent retaliation",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA20000/article/DGXZQOGR22CJJ0S6A221C2000000"
-        },
-        {
-          "title": "Today's term 'Modified Sainte-Laguë method'; proportional seat allocation favorable to small parties",
-          "url": "https://www.nikkei.com/paper/20261224M101/EA20000/article/DGXZQOUA261RE0W6A021C2000000"
+          "title": "Today's Term: Quantum-Resistant Encryption; Cryptography Technology Difficult to Decrypt Even with Quantum Computers",
+          "url": "https://www.nikkei.com/paper/20261225M101/EA20000/article/DGXZQOSG2476N0U6A221C2000000"
         }
       ]
     },
@@ -85,48 +85,60 @@
       "name": "Politics & Diplomacy",
       "articles": [
         {
-          "title": "Defense Ministry issues 'Reiwa industrial promotion'; new security documents show startup momentum rising",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA216TY0R21C26A2000000"
+          "title": "Money Supply from Financial Markets to Defense Sector; Government Uses New Security Documents as Catalyst",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA216V80R21C26A2000000"
         },
         {
-          "title": "Fiscal 'war-fighting capacity' in emergency; long-term debt balance worsens by hundreds of trillions in crisis",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA073560X01C26A2000000"
+          "title": "Maritime Safety Budget Increased 200 Billion Yen Over Five Years; 90 Patrol Vessels by FY2029 for Senkaku Response",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA23BGL0T21C26A2000000"
         },
         {
-          "title": "Democratic Reform, CDPn gives up year-end merger; Arita and Waseda abandon merger plans",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA2374S0T21C26A2000000"
+          "title": "Democratic Reform Association to Dissolve; Party Chairman Ozawa Announces; 8 Members Return to Constitutional Democratic Party, 9 Become Independents",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA248D00U6A221C2000000"
         },
         {
-          "title": "Diet session extended twice yearly for first time in 15 years; Takaichi administration maintains 'upper house assertiveness'",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA237HK0T21C26A2000000"
+          "title": "Japan-U.S. Talks to Clarify Futenma Return Timeline; Prime Minister Conveys to Okinawa; Revitalization Budget 317.8 Billion Yen",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA241G40U6A221C2000000"
         },
         {
-          "title": "Cyber defense expanding to critical infrastructure firms; Cyber Security Minister Furukawa considers",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA185ZE0Y6A211C2000000"
+          "title": "Foreign Journalist Detained by Russia; Foreign Ministry Holds Third Consular Meeting; Name Disclosed for First Time",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA242CY0U6A221C2000000"
         },
         {
-          "title": "Ruling and opposition parties in upper house suspend bureaucrat lectures at political fund-raisers; response to education minister issue",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA238Y90T21C26A2000000"
+          "title": "Regional Economic Revitalization Over 5 Trillion Yen in Five Years; Separate Budget for Infrastructure Development and Capital Investment",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA241YJ0U6A221C2000000"
         },
         {
-          "title": "AI to handle online shopping and administrative procedures; government secures budget for demonstration",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA232MK0T21C26A2000000"
+          "title": "Promote Stockpiling of Disaster Beds; New Local Allocation Tax Bracket; 300 Billion Yen in FY2027",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA245Y40U6A221C2000000"
         },
         {
-          "title": "JSDF captain death incident; PM Takaichi says 'report should have come sooner'",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA23BF10T21C26A2000000"
+          "title": "Party Leaders' Debate Monthly, Prime Minister's Parliament Attendance to Decrease; LDP Approves Diet Reform Proposal",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA247RX0U6A221C2000000"
         },
         {
-          "title": "PM Takaichi defends Education Minister Seki; 'earnestly attempting to explain'",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA23B9O0T21C26A2000000"
+          "title": "Legal Framework for Protection of Sensitive Information Such as Genome; Expert Committee Submits Proposal to Economic Security Minister",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA243U50U6A221C2000000"
         },
         {
-          "title": "Defense Ministry FY2027 budget: 700 billion yen for production base and command control",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA232G90T21C26A2000000"
+          "title": "SME Price Transfer and Commercial Practice Reform; Nishi Vice Chief Cabinet Secretary Announces; Reform Plan for 16 Industries",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA242TA0U6A221C2000000"
         },
         {
-          "title": "PM Takaichi's activities on the 23rd",
-          "url": "https://www.nikkei.com/paper/20261224M101/PD00000/article/DGXZQOUA231GV0T21C26A2000000"
+          "title": "LDP and Ishin to Establish Third-Party Committee on Political Funds; Discuss Recipient and Upper Limit Regulations",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA2444M0U6A221C2000000"
+        },
+        {
+          "title": "Inochi Party Dissolves Upper House Faction; Special Session Vote Could Not Be Aligned",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA2473Z0U6A221C2000000"
+        },
+        {
+          "title": "List of Laws Enacted in Special Session",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA242IA0U6A221C2000000"
+        },
+        {
+          "title": "Prime Minister Takaichi's Movements on the 24th",
+          "url": "https://www.nikkei.com/paper/20261225M101/PD00000/article/DGXZQOUA242YX0U6A221C2000000"
         }
       ]
     },
@@ -134,52 +146,40 @@
       "name": "Economy & Policy",
       "articles": [
         {
-          "title": "National tax revenue approaches 100 trillion yen in FY27; inflation and corporate earnings contribute",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA239ZA0T21C26A2000000"
+          "title": "Elderly Healthcare 30% Cost-Sharing Expansion; Target Range Undecided; Postponed With Spring 2025 Unified Elections in Mind",
+          "url": "https://www.nikkei.com/paper/20261225M101/EP00000/article/DGXZQOUA230UW0T21C26A2000000"
         },
         {
-          "title": "FY2027 budget proposal assumes 3.9% interest rate; national bond expenses reach record 34.7 trillion yen",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA168Y00W6A211C2000000"
+          "title": "FY2027 Budget Plan; Total Expenditure 151.66 Trillion Yen; Tax Revenue 99.76 Trillion Yen",
+          "url": "https://www.nikkei.com/paper/20261225M101/EP00000/article/DGXZQOUA245S40U6A221C2000000"
         },
         {
-          "title": "Long-term care 20% copay expands after 5 years, for income above 2.4 million yen; revision rate 3.71%",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA231YO0T21C26A2000000"
+          "title": "20% of Corporate Captive Power Plants Exceed 'Aging' Threshold; Decommissioning Would Increase Power Purchases",
+          "url": "https://www.nikkei.com/paper/20261225M101/EP00000/article/DGXZQOUA118FP0R11C26A2000000"
         },
         {
-          "title": "Grant scholarships up 12%, private university students living away from home 910,000→1.02 million yen; responding to price increases",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUD1676U0W6A211C2000000"
+          "title": "Finance Minister Katayama: 'End Years of Insufficient Investment'; Year-End Economist Reception",
+          "url": "https://www.nikkei.com/paper/20261225M101/EP00000/article/DGXZQOCD208JC0Q6A121C2000000"
         },
         {
-          "title": "New childbirth cost subsidy system starts February 2028; insurance benefit total increases 69 billion yen",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA192DD0Z11C26A1000000"
+          "title": "Patent Office to Introduce International Application System from 2028; Improved Convenience with Online Completion",
+          "url": "https://www.nikkei.com/paper/20261225M101/EP00000/article/DGXZQOUA232K60T21C26A2000000"
         },
         {
-          "title": "Individual bonds FY2027 at 15.5 trillion yen, 2.6x increase; market issuance unchanged",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA23B5C0T21C26A2000000"
+          "title": "Long-Term Care Insurance Premiums Increased for Elderly with Combined Income of 1.4 Million Yen or More; From FY2027",
+          "url": "https://www.nikkei.com/paper/20261225M101/EP00000/article/DGXZQOUA242XX0U6A221C2000000"
         },
         {
-          "title": "FY2027 real growth rate 1.1→1.4%; government raises forecast with consumption tax cuts and public-private investment",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA22BX30S6A221C2000000"
+          "title": "Public High School National Institute of Technology Operating Cost Support Doubled; Ministry of Internal Affairs, From FY2027 for Science and Engineering Talent Development",
+          "url": "https://www.nikkei.com/paper/20261225M101/EP00000/article/DGXZQOUA245CQ0U6A221C2000000"
         },
         {
-          "title": "Japan's labor productivity ranks 31st among OECD members in 2025; lowest in G7",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA232OO0T21C26A2000000"
+          "title": "Consumption Tax Cut Boosts FY2027 Growth Rate by 0.1 Percentage Point; Government Outlook",
+          "url": "https://www.nikkei.com/paper/20261225M101/EP00000/article/DGXZQOUA2490F0U6A221C2000000"
         },
         {
-          "title": "Japan's DOGE returns 3.5 trillion yen to national treasury; to be used to fill defense and consumption tax cut gaps",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA219YK0R21C26A2000000"
-        },
-        {
-          "title": "FY2027 local allocation tax record high 24.7 trillion yen; general treasury 77.3 trillion yen",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA231TJ0T21C26A2000000"
-        },
-        {
-          "title": "Income-linked support funds FY2027 at full 27,000 yen; increased to reflect tax revenue growth",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA23BWJ0T21C26A2000000"
-        },
-        {
-          "title": "Squid catch quota FY2027 down 11% to 60,900 tons; Fisheries Agency policy",
-          "url": "https://www.nikkei.com/paper/20261224M101/EP00000/article/DGXZQOUA231X40T21C26A2000000"
+          "title": "Ministry of Internal Affairs Issues Stern Warning to Docomo; 5G Communication Disruptions Affect 4.95 Million People Cumulatively",
+          "url": "https://www.nikkei.com/paper/20261225M101/EP00000/article/DGXZQOUA2477T0U6A221C2000000"
         }
       ]
     },
@@ -187,12 +187,21 @@
       "name": "Opinion",
       "articles": [
         {
-          "title": "When populism loses; Trump's fate and Kennedy's implications",
-          "url": "https://www.nikkei.com/paper/20261224M101/TCR0000/article/DGXZQODB101SM0Q6A211C2000000"
+          "title": "[FT] Power of 'China Shock 2.0'; Absolute Advantage in Global Manufacturing",
+          "url": "https://www.nikkei.com/paper/20261225M101/TCR0000/article/DGXZQOCB22C4O0S6A221C2000000"
         },
         {
-          "title": "Global Opinion: Africa's Appeal in Healthcare Investment Growing - Dellis Darko",
-          "url": "https://www.nikkei.com/paper/20261224M101/TCR0000/article/DGXZQOCD028YB0S6A101C2000000"
+          "title": "Economist 360° Perspective: Take Seriously the Warning on Yen Weakness — Kazuo Monma",
+          "url": "https://www.nikkei.com/paper/20261225M101/TCR0000/article/DGXZQOCD184X60Y6A211C2000000"
+        }
+      ]
+    },
+    {
+      "name": "衆院議員定数削減特集",
+      "articles": [
+        {
+          "title": "House of Representatives Proportional Representation Cut by 31, Single-Seat Districts Gain Weight — Concerns Raised That 'Public Will Representation Will Be Compromised'",
+          "url": "https://www.nikkei.com/paper/20261225M101/M101000/article/DGXZQOUA076LZ0X01C26A2000000"
         }
       ]
     },
@@ -200,32 +209,32 @@
       "name": "Finance",
       "articles": [
         {
-          "title": "Kampo Life to Inject Additional 100 Billion Yen into Daiwa Asset - Funds for Asset Management Acquisition",
-          "url": "https://www.nikkei.com/paper/20261224M101/EE90000/article/DGXZQOUB232O30T21C26A2000000"
+          "title": "7 U.S. Bank Failures in 2026, Highest Level in 9 Years — Real Estate Lending Deteriorates Amid Rising Interest Rates",
+          "url": "https://www.nikkei.com/paper/20261225M101/EE90000/article/DGXZQOGN03CZP0T01C26A2000000"
         },
         {
-          "title": "Mizuho Launches Largest Domestic 3 Trillion Yen Fund - M&A Financing to Support Corporate Restructuring",
-          "url": "https://www.nikkei.com/paper/20261224M101/EE90000/article/DGXZQOUB2338X0T21C26A2000000"
+          "title": "JCB Invests 2 Billion Yen in MoneyForward Subsidiary — Consolidates Payments and Lending for SMEs",
+          "url": "https://www.nikkei.com/paper/20261225M101/EE90000/article/DGXZQOUB224EW0S6A221C2000000"
         },
         {
-          "title": "Sumitomo Mitsui FG President Nakajima: 'Raise FY2028 Net Profit Target' - To Mid-2 Trillion Yen Range",
-          "url": "https://www.nikkei.com/paper/20261224M101/EE90000/article/DGXZQOUB155GT0V11C26A2000000"
+          "title": "Nippon Life Asahi President: 'Leveraging U.S. Pension Development Methods' — Countering Investment Trusts Amid Rising Rates",
+          "url": "https://www.nikkei.com/paper/20261225M101/EE90000/article/DGXZQOUB083S00Y6A201C2000000"
         },
         {
-          "title": "SBI Shinsei Bank Expands Regional Bank Lending Partnerships to 62 Banks, 4x Increase - Targeting 600 Billion Yen",
-          "url": "https://www.nikkei.com/paper/20261224M101/EE90000/article/DGXZQOUB163DW0W6A211C2000000"
+          "title": "Financial Services Agency to Examine Expansion of Banking Group Business Scope — Expert Panel Discussion",
+          "url": "https://www.nikkei.com/paper/20261225M101/EE90000/article/DGXZQOUB249UW0U6A221C2000000"
         },
         {
-          "title": "Tokyo Century Invests 30 Billion Yen in U.S. Power Company",
-          "url": "https://www.nikkei.com/paper/20261224M101/EE90000/article/DGXZQOUB18CLL0Y6A211C2000000"
+          "title": "BOJ Governor Ueda on AI Trends: 'Important Checkpoint for Reviewing Rate Hike Pace'",
+          "url": "https://www.nikkei.com/paper/20261225M101/EE90000/article/DGXZQOUB243UF0U6A221C2000000"
         },
         {
-          "title": "Financial Services Agency Budget Plan Allocates 4.8 Billion Yen for Cyber Attack Countermeasures - To Inspect Systems Using AI",
-          "url": "https://www.nikkei.com/paper/20261224M101/EE90000/article/DGXZQOUB231ZS0T21C26A2000000"
+          "title": "Daiichi Life Raises Starting Salary for Specialists to 450,000 Yen — 30% Increase to Secure Digital Talent",
+          "url": "https://www.nikkei.com/paper/20261225M101/EE90000/article/DGXZQOUB242SH0U6A221C2000000"
         },
         {
-          "title": "Higo Bank Appoints Vice President Takamoto as New President - First Leadership Change in 9 Years; Kasahara to Focus on Kyushu FG Management",
-          "url": "https://www.nikkei.com/paper/20261224M101/EE90000/article/DGXZQOJC233ET0T21C26A2000000"
+          "title": "Matsui Securities to Begin Handling Fractional Share Trading — All Major Online Brokers Now Covered",
+          "url": "https://www.nikkei.com/paper/20261225M101/EE90000/article/DGXZQOUB243810U6A221C2000000"
         }
       ]
     },
@@ -233,104 +242,94 @@
       "name": "Global Markets",
       "articles": [
         {
-          "title": "IPO 'Worst Year' as 60% of Listings Trade Below Offering Price - Disappointment Over Fund Profit-Taking",
-          "url": "https://www.nikkei.com/paper/20261224M101/ENG0000/article/DGXZQOUB210TT0R21C26A2000000"
+          "title": "State Corporate Investment Surges 11-Fold in 10 Years — Market Skeptical of Private Sector Involvement, Stock Rally Won't Last",
+          "url": "https://www.nikkei.com/paper/20261225M101/ENG0000/article/DGXZQOUB214FN0R21C26A2000000"
         },
         {
-          "title": "U.S. Long-Term Interest Rates Enter '5%' Era - Rate Hikes and Fiscal Concerns Drive Upward Pressure",
-          "url": "https://www.nikkei.com/paper/20261224M101/ENG0000/article/DGXZQOUB177VR0X11C26A2000000"
+          "title": "U.S. Prices May See Broader Fuel Surcharges in Early Year — Fed: 'Major Price Hikes Under Inflation'",
+          "url": "https://www.nikkei.com/paper/20261225M101/ENG0000/article/DGXZQOGN23CWX0T21C26A2000000"
         },
         {
-          "title": "Euro Hits 14-Month Low Against Yen - Political Uncertainty and Doubts About Economic Recovery",
-          "url": "https://www.nikkei.com/paper/20261224M101/ENG0000/article/DGXZQOUB2351C0T21C26A2000000"
+          "title": "'Performance Option Trading' Takes Root in U.S. — New Indicator Reflects AI-Related Earnings Growth Expectations",
+          "url": "https://www.nikkei.com/paper/20261225M101/ENG0000/article/DGXZQOUB23B7V0T21C26A2000000"
         },
         {
-          "title": "Currency Futures Position Disclosure Increased to Twice Weekly - Still Concerns About Real-Time Reporting",
-          "url": "https://www.nikkei.com/paper/20261224M101/ENG0000/article/DGXZQOUB225G10S6A221C2000000"
+          "title": "Cocoa Futures Hit 3-Month High — Concerns Over Production Cuts from Drought in West Africa",
+          "url": "https://www.nikkei.com/paper/20261225M101/ENG0000/article/DGXZQOUB241YR0U6A221C2000000"
         }
       ]
     },
     {
-      "name": "外交文書公開特集",
+      "name": "国際・アジア",
       "articles": [
         {
-          "title": "Military Incident Triggers Okinawa Burden Reduction Efforts; Murayama Focused on China Relations - 1995 Diplomatic Documents",
-          "url": "https://www.nikkei.com/paper/20261224M101/M101000/article/DGXZQOUA228HD0S6A221C2000000"
+          "title": "AI-Made Short Dramas Sweep China — K-pop BTS Wave Strikes Again from Korea",
+          "url": "https://www.nikkei.com/paper/20261225M101/FFJ0000/article/DGXZQOGM10AL60Q6A211C2000000"
+        },
+        {
+          "title": "Chiikawa Stirs Alibaba and Samsung — Commercial Opportunities Expand Across Asia",
+          "url": "https://www.nikkei.com/paper/20261225M101/FFJ0000/article/DGXZQOGM163BI0W6A211C2000000"
+        },
+        {
+          "title": "Rice Prices Up 40%, Creeping Grain Inflation — Fertilizer Costs and Drought Compound Upward Pressure",
+          "url": "https://www.nikkei.com/paper/20261225M101/FFJ0000/article/DGXZQOCD0136B0R01C26A2000000"
+        },
+        {
+          "title": "[FT] India's Gender Conflict Threatens Economic Growth — Marriage Destabilized, Birth Rate Falls",
+          "url": "https://www.nikkei.com/paper/20261225M101/FFJ0000/article/DGXZQOCB242230U6A221C2000000"
         }
       ]
     },
     {
-      "name": "Asia Business",
+      "name": "International",
       "articles": [
         {
-          "title": "Korean Spicy Noodle Boom in India - Foreign Correspondents Select Hit Products Across 8 Asian Countries in 2026",
-          "url": "https://www.nikkei.com/paper/20261224M101/FFE0000/article/DGXZQOGS17AVO0X11C26A2000000"
+          "title": "2.9 Trillion Yen in Chinese Bonds Suspended — Local Governments' Credit Weakens Amid Debt Expansion",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGM18CCE0Y6A211C2000000"
         },
         {
-          "title": "Emerging EV Maker EMT Opens Completed Vehicle Factory in China - Begins Lightweight Production in 2027",
-          "url": "https://www.nikkei.com/paper/20261224M101/FFE0000/article/DGXZQOGM028770S6A101C2000000"
-        }
-      ]
-    },
-    {
-      "name": "International 1",
-      "articles": [
-        {
-          "title": "40% of U.S. Data Center Plans Located in 'Regulated States' - Concerns Over Construction Slowdown",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF10000/article/DGXZQOGN267670W6A121C2000000"
+          "title": "Singapore Authorities to Prosecute MegaSpeed — Hearing on 28th",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGM246EZ0U6A221C2000000"
         },
         {
-          "title": "Australia Mandates AI Power Infrastructure Costs Be Borne by Operators - Global Regulatory Expansion Accelerates",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF10000/article/DGXZQOGM170AG0X11C26A2000000"
+          "title": "Russia and Ukraine Enter Year-End Ceasefire — Black Sea Included With Conditions",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGR229JR0S6A221C2000000"
         },
         {
-          "title": "U.S. Southern Command Conducts Military Training Around Cuba - Deploys Hundreds of Marines",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF10000/article/DGXZQOGN234XE0T21C26A2000000"
+          "title": "Trump: 'Important Step Toward Peace' — Evaluates Christmas Ceasefire Over Ukraine",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOCB245KD0U6A221C2000000"
         },
         {
-          "title": "China Strengthens Rare Earth Export Restrictions If U.S. Semiconductor Regulation Bill Passes - Reuters Reports",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF10000/article/DGXZQOGM23A3Q0T21C26A2000000"
+          "title": "Italian Opposition Unites 'Against Meloni' — Unified Candidates to Be Selected for 2027 General Election",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGR22ADN0S6A221C2000000"
         },
         {
-          "title": "Trump Expresses Concerns Over Semiconductor Export Restriction Bill - Unclear on Signing Plans",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF10000/article/DGXZQOGN230HE0T21C26A2000000"
-        }
-      ]
-    },
-    {
-      "name": "International 2",
-      "articles": [
-        {
-          "title": "Qatar Launches All-Out Effort to Maintain LNG Dominance - Exports at Half Pre-U.S.-Iran Conflict Levels",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF20000/article/DGXZQOGR0300R0T01C26A2000000"
+          "title": "East Timor Oil Minister on Giant Gas Field: 'China Also Interested' — Seeks Partners After Japan-Australia Withdrawal",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGM039CM0T01C26A2000000"
         },
         {
-          "title": "South Korean University Students Hold Large Rally in Seoul - Opposition to Supreme Court Chief Impeachment Grows",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF20000/article/DGXZQOGM227ZN0S6A221C2000000"
+          "title": "Infectious Disease Threat Returns — Ebola Deaths Reach 6,879 in Democratic Congo, Measles Outbreak in U.S.",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGR15BD30V11C26A2000000"
         },
         {
-          "title": "South Korea Plans to Relocate Central Bank to Sejong City - Korean Bank Labor Union Opposes Government Announcement",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF20000/article/DGXZQOGM232N90T21C26A2000000"
+          "title": "French Presidential Election Moved Up One Week Over Riot Concerns — First Round Voting on April 11, 2027",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGR23COZ0T21C26A2000000"
         },
         {
-          "title": "Climate Change Wreaks Havoc Globally - Indonesian Forest Fire Area Equivalent to 16 Tokyos",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF20000/article/DGXZQOGM076DP0X01C26A2000000"
+          "title": "China Conducts Operations Again Off Taiwan's East Coast — Counter to Japan-Philippines Accord Negotiations",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGM249KM0U6A221C2000000"
         },
         {
-          "title": "Ukraine Central Bank Governor Resigns, Resists Government Pressure for Fiscal Support - Questions Over Independence",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF20000/article/DGXZQOGR22C5W0S6A221C2000000"
+          "title": "Tanker Attacked Off Southern Iraq — Drones Target 3 Vessels",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOCB246OJ0U6A221C2000000"
         },
         {
-          "title": "Russia and 3 Other Nations Push Armenia Toward Referendum - Aim to Keep Country in Their Sphere",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF20000/article/DGXZQOGR230GL0T21C26A2000000"
+          "title": "Seoul High Court Sentences Former Unification Church Leader Han to 2 Years 4 Months Prison — For Providing Money and Goods",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGM247SS0U6A221C2000000"
         },
         {
-          "title": "Iranian Drones Use NVIDIA Semiconductors in Attacks on U.S. Military",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF20000/article/DGXZQOCB233FN0T21C26A2000000"
-        },
-        {
-          "title": "Philippine Congress Approves New Vice President - Successor to Impeached Sara Duterte",
-          "url": "https://www.nikkei.com/paper/20261224M101/FF20000/article/DGXZQOCB238E00T21C26A2000000"
+          "title": "UN General Assembly Appoints Pollaad as Interim Secretary-General — Risk of Prolonged Leadership Vacancy",
+          "url": "https://www.nikkei.com/paper/20261225M101/FF80000/article/DGXZQOGN23CKS0T21C26A2000000"
         }
       ]
     },
@@ -338,68 +337,64 @@
       "name": "Business 1",
       "articles": [
         {
-          "title": "Food Industry Faces Repeated Cartel Suspicions - Sales Impact Limited, Fines Risk Remains",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC216IQ0R21C26A2000000"
+          "title": "Mercian Exports First Low-Price Domestic Wine — Targeting Taiwan, Appealing to Young Consumers",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC145750U6A211C2000000"
         },
         {
-          "title": "China Fines 2 Local Subsidiaries of Shin-Etsu Chemical Others 12.5 Billion Yen - Violations in Rare Metals Regulations",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOGM235JM0T21C26A2000000"
+          "title": "Toyota-Nissan Partnership Negotiations — Industry Crisis Brings Together 70-Year Rivals",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC23AWD0T21C26A2000000"
         },
         {
-          "title": "Mitsui Fudosan Builds Next-Generation Wooden Building - Domestic Tallest, Highlights Wood's Warmth Through Fireproof Technology",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC219XA0R21C26A2000000"
+          "title": "Seven's Growth Strategy Shows Mixed Results — External Partnerships for Data Utilization, Investment in Eastern European Company Abandoned",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC1746G0X11C26A2000000"
         },
         {
-          "title": "SpaceX Achieves Complete Rocket Recovery - Progress Toward Musk's 'Weekly Launch' Vision",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOGN22CLA0S6A221C2000000"
+          "title": "Major Manufacturers Unite for Domestic Humanoid Robot Mass Production — Atom and Renesas, Components Also 'Decouple from China'",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC192ZG0Z11C26A2000000"
         },
         {
-          "title": "Hankyu Invests 820 Billion Yen in Osaka Umeda Station Redevelopment - Twin Towers and More by 2039",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUF236AH0T21C26A2000000"
+          "title": "ANA to Introduce Starlink In-Flight Wi-Fi from 2028 — Select Aircraft on Domestic and International Routes",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC248KN0U6A221C2000000"
         },
         {
-          "title": "JT and U.S. Major Increase Acquisition Price to 6.2 Trillion Yen for 'Final Proposal' to Imperial Brands",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC221ZC0S6A221C2000000"
+          "title": "GMO Ends FX-Related Services After Unauthorized Access — 'Prioritizing Customer Safety'",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC249RU0U6A221C2000000"
         },
         {
-          "title": "LINE Yahoo Camp Proposes 3,900 Yen Kakaku.com Acquisition Price - Exceeds EQT's Offer",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC23C7Y0T21C26A2000000"
+          "title": "Leader's Voice: USMH President Ide — Eyeing Food Tax Cut, 'No Price Hikes in March and April'",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC157I00V11C26A2000000"
         },
         {
-          "title": "Leader's Voice: Nokia's Hotard CEO 'Co-Research on Physical AI with Japanese Manufacturers'",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC045V40U6A101C2000000"
+          "title": "40% Say They'll Reduce Dining Out With Food Tax Cut, 46% Intend to Save — Dentsu Research",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC235BS0T21C26A2000000"
         },
         {
-          "title": "Toyota to Renovate Motomachi Plant - Halts Mass Production Line in 2029, Resumes in 2033",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOFD233FB0T21C26A2000000"
+          "title": "Lester to Acquire Toshiba-Affiliated Power Semiconductor Sales Company — Brings in Specialized Talent",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC305Z90Q6A031C2000000"
         },
         {
-          "title": "Elephantech Enters U.S. Market with AI Semiconductor Substrates - Raises 7 Billion Yen",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC2327H0T21C26A2000000"
+          "title": "11 Japanese Automakers' November Global Production Up for First Time in 4 Months — Honda Recovers North American Output",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC243I00U6A221C2000000"
         },
         {
-          "title": "'Genki Sushi' Acquires Fried Sandwich Specialist - Stores in Ginza, Asakusa and Niseko",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOCC226U20S6A221C2000000"
+          "title": "Mercari Mobile to End Service in June 2027 — 'Comprehensive Judgment Based on KPIs'",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC2489L0U6A221C2000000"
         },
         {
-          "title": "Tokyo Electric Power EP to Lower Electricity Rates in 7 Regions Outside Greater Tokyo - From April 2027",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC236VY0T21C26A2000000"
+          "title": "Tsukishima HD and JFE Engineering end integration talks on water pipe business; synergies not evident",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC2492H0U6A221C2000000"
         },
         {
-          "title": "Tohoku Electric Power and EDF agree on nuclear cooperation, collaborating on power plant maintenance",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOCC2341K0T21C26A2000000"
+          "title": "Toho HD's countermeasure to bulk acquisition ruling reversed; over 3D",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC248Q40U6A221C2000000"
         },
         {
-          "title": "KOKUSAI acquires land in South Korea, preparing semiconductor equipment factory amid AI demand",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC237W20T21C26A2000000"
+          "title": "Sumitomo Chemical acquires Toray's battery material South Korea subsidiary; unifies membrane production and coating",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC247NV0U6A221C2000000"
         },
         {
-          "title": "GMO Internet suspends server rentals due to unauthorized access, second incident in December",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC238E40T21C26A2000000"
-        },
-        {
-          "title": "BYD's 'Atto' to resume shipments on the 24th following headlight specification changes",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB10000/article/DGXZQOUC23A6J0T21C26A2000000"
+          "title": "KDDI-affiliated Live Pocket: 10.39 million email addresses leaked; unauthorized access to outsourcing partner",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB10000/article/DGXZQOUC247O30U6A221C2000000"
         }
       ]
     },
@@ -407,16 +402,16 @@
       "name": "Business 2",
       "articles": [
         {
-          "title": "Kamiyama Marugoto Kosen establishes 9 companies in just 4 years since opening, focusing on entrepreneurship education",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB20000/article/DGXZQOUC1466V0U6A211C2000000"
+          "title": "Makino President: 'Machine tool sector facing winnowing'; survival through shareholder-focused management",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB20000/article/DGXZQOUC098MX0Z01C26A2000000"
         },
         {
-          "title": "Only 40% of companies implement hiring-linked internships as workplace burden grows",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB20000/article/DGXZQOUC177HS0X11C26A1000000"
+          "title": "Global leader Nakanishi with 'tooth-grinding technology' now targeting neurosurgery; 100 billion yen for equipment and M&A",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB20000/article/DGXZQOUC01BB10R01C26A2000000"
         },
         {
-          "title": "Aoi Electronics converts Sharp's former factory into AI semiconductor hub, sparing no investment in backend processes",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB20000/article/DGXZQOCC0769C0X01C26A2000000"
+          "title": "Hit remedy Seven-Eleven's 'Showdown Friday'; targeting evening at-home time with Don Beiye ice cream",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB20000/article/DGXZQOCD187WN0Y6A211C2000000"
         }
       ]
     },
@@ -424,44 +419,44 @@
       "name": "Business 3",
       "articles": [
         {
-          "title": "South Korea pursues sovereign AI with LG and SK as pillars, government-led 'third pole' bid",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQOUC145T20U6A211C2000000"
+          "title": "Emerging companies exceeding $100 million in sales, 2 in Japan; Dilbert ranks first",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQOUC081260Y6A201C2000000"
         },
         {
-          "title": "Service Union demands 6% wage hike to secure talent amid surging international visitor demand",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQOUC164X80W6A211C2000000"
+          "title": "'China and North Korea targeting Japan with fierce AI attacks': CloudStrike CEO",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQOGN2203A0S6A221C2000000"
         },
         {
-          "title": "Electrical Machinery Union demands base salary increase of 19,000 yen or more, highest under current system",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQOUC23AO00T21C26A2000000"
+          "title": "Aeon to manually shut off LPG for seismic intensity 6-weak and above; countermeasures following Kumamoto explosion",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQOUC244450U6A221C2000000"
         },
         {
-          "title": "Toyota targets 5.3 million hybrid production units in 2027, highest on record amid rising global demand",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQOFD231ZT0T21C26A2000000"
+          "title": "Fujitec announces first new medium-term plan under EQT; targets 15% operating margin by 2030",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQOUC243PN0U6A221C2000000"
         },
         {
-          "title": "Meta's Muse improves ease of use for domestic scheduling and travel apps, partners with 7 companies",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQOUC2314C0T21C26A2000000"
+          "title": "Oasis re-contracts stock sale to LINE Yahoo camp; Kakaku.com TOB",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQOUC2487Y0U6A221C2000000"
         },
         {
-          "title": "Nippon Paper sells Finnish subsidiary, records 8 billion yen extraordinary loss from business value reassessment",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQOUC2379P0T21C26A2000000"
+          "title": "NSSK proposing acquisition of Kobayashi Pharmaceutical acquires 11% stake; founding family transfers portion",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQOUF245HX0U6A221C2000000"
         },
         {
-          "title": "JR West Japan raises fares 11% from March 2028, first increase excluding consumption tax since privatization",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQOUF237ZQ0T21C26A2000000"
+          "title": "Nippon Yusen appoints Takuji Banno as president; Soga becomes chairman; building revenue base through M&A",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQOUC111L80R11C26A2000000"
         },
         {
-          "title": "Nikkei BP invests in medical AI startup Iris, collaborating on physician literature search",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQOUC216MJ0R21C26A2000000"
+          "title": "Stanley Electric President Yasuaki Kaizumi resigns; inappropriate conduct flagged by internal reporting",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQOUC248OU0U6A221C2000000"
         },
         {
-          "title": "Yoichi Iijima becomes president of Nippon Polyethylene",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQODZ00005_T21C26A2000000"
+          "title": "Arc appoints Michiyasu Yamada as president",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQODZ00002_U6A221C2000000"
         },
         {
-          "title": "Takashi Yasuda becomes president of Nippon Polypropylene",
-          "url": "https://www.nikkei.com/paper/20261224M101/TB30000/article/DGXZQODZ00004_T21C26A2000000"
+          "title": "Hagiwara TechnoSolutions appoints Moritaka Kimura as president",
+          "url": "https://www.nikkei.com/paper/20261225M101/TB30000/article/DGXZQODZ00003_U6A221C2000000"
         }
       ]
     },
@@ -469,28 +464,28 @@
       "name": "Investment 1",
       "articles": [
         {
-          "title": "Reporter's Eye: Seven & i Holdings appoints new top executive in 20 years to revitalize U.S. subsidiary, investing 2 trillion yen to improve ROIC",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTB0000/article/DGXZQOUB075KE0X01C26A2000000"
+          "title": "Share buybacks exceed dividends; 12 trillion yen in April-September; Toyota group unwinding cross-shareholdings a factor",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTB0000/article/DGXZQOUB181L50Y6A211C2000000"
         },
         {
-          "title": "Buffalo reduces foreign shareholders to under 50% through share buyback, removing acquisition constraints",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTB0000/article/DGXZQOUB029LE0S6A201C2000000"
+          "title": "Audit opinion 'unqualified,' 9 cases including Nidec in FY2025; highest since post-Lehman",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTB0000/article/DGXZQOUB015EO0R01C26A2000000"
         },
         {
-          "title": "EY Shinnihon Audit Corporation reflects accountants' AI utilization in personnel evaluations",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTB0000/article/DGXZQOUB143830U6A211C2000000"
+          "title": "Shimamura net profit hits 6-year high; June-November up 6%, strong PB and character products",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTB0000/article/DGXZQOUB238PA0T21C26A2000000"
         },
         {
-          "title": "Hirose Electric plans share buyback of up to 25 billion yen, equivalent to 3% of issued shares",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTB0000/article/DGXZQOUC237KS0T21C26A2000000"
+          "title": "Heiwado net profit down 27%; June-November amid intensifying competition, withdraws from China operations",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTB0000/article/DGXZQOUF241MT0U6A221C2000000"
         },
         {
-          "title": "Former Murakami Fund group increases Yamada Holdings stake, exceeding 17% ownership",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTB0000/article/DGXZQOUB237E90T21C26A2000000"
+          "title": "Minebea Mitsumi Chair: 'Lower priority for large M&A'; shifting focus to existing business growth",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTB0000/article/DGXZQOUB152Q80V11C26A2000000"
         },
         {
-          "title": "Tobu Railway expands shareholder benefits, offering points for long-term holdings",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTB0000/article/DGXZQOUB236RH0T21C26A2000000"
+          "title": "Deloitte Tohmatsu monitors outsourcing partner information management with AI; streamlines risk surveys",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTB0000/article/DGXZQOUB211I30R21C26A2000000"
         }
       ]
     },
@@ -498,20 +493,24 @@
       "name": "Investment 2",
       "articles": [
         {
-          "title": "Scramble Small-cap stocks face continued headwinds as new fund rules risk narrowing growth capital flows",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTC0000/article/DGXZQOUB2260V0S6A221C2000000"
+          "title": "Can BOJ's position hold, elusive rate hike ceiling; 2.25% emerges following Fed",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTC0000/article/DGXZQOUB217B10R21C26A2000000"
         },
         {
-          "title": "Nikkei average closes down 816 yen on concerns over U.S. semiconductor export controls",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTC0000/article/DGXZQOFL230M3TT21C26A2000000"
+          "title": "Nikkei 225 closes 418 yen higher; Santa rally blocked by '61,000 yen wall'",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTC0000/article/DGXZQOUB23CQLTT21C26A2000000"
         },
         {
-          "title": "Big & Small: Room for revaluation in growth stocks after the party",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTC0000/article/DGXZQOUB21AYX0R21C26A2000000"
+          "title": "Roundtable Discussion: Consumption tax rate reduction and prices",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTC0000/article/DGXZQOUB22BFL0S6A221C2000000"
         },
         {
-          "title": "What direction will the yen take, affecting U.S. stock fund performance?",
-          "url": "https://www.nikkei.com/paper/20261224M101/DTC0000/article/DGXZQOUB024PB0S6A201C2000000"
+          "title": "What impact does U.S. economic policy have on markets?",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTC0000/article/DGXZQOUB048CH0U6A201C2000000"
+        },
+        {
+          "title": "2-year bond auction 'smooth'; buying ahead of reduced issuance outlook",
+          "url": "https://www.nikkei.com/paper/20261225M101/DTC0000/article/DGXZQOUB247EA0U6A221C2000000"
         }
       ]
     },
@@ -519,36 +518,28 @@
       "name": "Commodities",
       "articles": [
         {
-          "title": "NOR-type memory prices double in a year as datacenter demand tightens supply",
-          "url": "https://www.nikkei.com/paper/20261224M101/QM80000/article/DGXZQOUB043SR0U6A201C2000000"
+          "title": "Nickel hits 1-year low; EV battery demand brakes; surplus outlook strengthens",
+          "url": "https://www.nikkei.com/paper/20261225M101/QM80000/article/DGXZQOUB10A5E0Q6A111C2000000"
         },
         {
-          "title": "Price tells the story: International skim milk powder prices surge on protein popularity, exceeding cheese for first time in 13 years",
-          "url": "https://www.nikkei.com/paper/20261224M101/QM80000/article/DGXZQOUB295KG0Z21C26A0000000"
+          "title": "Resort membership rights fall for first time in 3 months; gains in high-price segment exhaust",
+          "url": "https://www.nikkei.com/paper/20261225M101/QM80000/article/DGXZQOUB086O00Y6A201C2000000"
         },
         {
-          "title": "Synthetic rubber prices for automobiles rise 6% as manufacturing cost pass-through accelerates",
-          "url": "https://www.nikkei.com/paper/20261224M101/QM80000/article/DGXZQOUB1074N0Q6A211C2000000"
+          "title": "November mid-career job opening rate 3.09x, 2-year high; cyber talent demand increases",
+          "url": "https://www.nikkei.com/paper/20261225M101/QM80000/article/DGXZQOUB1641N0W6A211C2000000"
         },
         {
-          "title": "Gasoline pump prices reach benchmark 175 yen, up 1.5 yen from previous week",
-          "url": "https://www.nikkei.com/paper/20261224M101/QM80000/article/DGXZQOUB236IH0T21C26A2000000"
+          "title": "'Rice still expensive' consumer appetite wanes; new rice promotion continues through December, downside bias strong",
+          "url": "https://www.nikkei.com/paper/20261225M101/QM80000/article/DGXZQOUB228SC0S6A221C2000000"
         },
         {
-          "title": "Asia-to-U.S. container shipment volume rises 8.9% in November as Vietnam and Thailand gain",
-          "url": "https://www.nikkei.com/paper/20261224M101/QM80000/article/DGXZQOUB18A6N0Y6A211C2000000"
+          "title": "Ferrochrome stainless steel raw material falls third quarter in a row; January-March 2027",
+          "url": "https://www.nikkei.com/paper/20261225M101/QM80000/article/DGXZQOUB240GX0U6A221C2000000"
         },
         {
-          "title": "Castor oil wholesale prices climb 4% for October-December bulk contracts",
-          "url": "https://www.nikkei.com/paper/20261224M101/QM80000/article/DGXZQOUB144XJ0U6A211C2000000"
-        },
-        {
-          "title": "Kobe Steel adds steel plate price increase",
-          "url": "https://www.nikkei.com/paper/20261224M101/QM80000/article/DGXZQOUB232N50T21C26A2000000"
-        },
-        {
-          "title": "Copper standard price drops 10,000 yen, lead falls 6,000 yen",
-          "url": "https://www.nikkei.com/paper/20261224M101/QM80000/article/DGXZQOUB232UC0T21C26A2000000"
+          "title": "Ensuiko Refinery raises sugar prices 5-7%; effective from February 17 shipments",
+          "url": "https://www.nikkei.com/paper/20261225M101/QM80000/article/DGXZQOUB241230U6A221C2000000"
         }
       ]
     },
@@ -556,16 +547,16 @@
       "name": "Economics Classroom",
       "articles": [
         {
-          "title": "Economic Classroom: Labor transition to growth industries lags, cross-sector job changes needed, by Hiroshi Teruyama",
-          "url": "https://www.nikkei.com/paper/20261224M101/KE80000/article/DGXZQOCD092JS0Z01C26A2000000"
+          "title": "Economic Classroom Job changers as 'experienced new employees'; support adaptation to new workplaces - Atsushi Nakahara",
+          "url": "https://www.nikkei.com/paper/20261225M101/KE80000/article/DGXZQOCD1591U0V11C26A2000000"
         },
         {
-          "title": "Personal View: Climate change adaptation starts at the dinner table, by Yasushi Miwa",
-          "url": "https://www.nikkei.com/paper/20261224M101/KE80000/article/DGXZQOCD105TD0Q6A111C2000000"
+          "title": "Personal View Reconsider financial education for youth - Nobuaki Ishii",
+          "url": "https://www.nikkei.com/paper/20261225M101/KE80000/article/DGXZQOCD0650B0W6A001C2000000"
         },
         {
-          "title": "Easy Economics: Rethinking the medical system (5) Side effects of drug price cuts",
-          "url": "https://www.nikkei.com/paper/20261224M101/KE80000/article/DGXZQOCD240O00U6A121C2000000"
+          "title": "Easy Economics Rethinking medical system reform (6) Public hospital reform and regional healthcare",
+          "url": "https://www.nikkei.com/paper/20261225M101/KE80000/article/DGXZQOCD240O90U6A121C2000000"
         }
       ]
     },
@@ -573,32 +564,36 @@
       "name": "Tokyo & Metro Economy",
       "articles": [
         {
-          "title": "Tokyo bear sightings continue, searching for 'appropriate distance' to keep bears away from people, Okutama patrols with dogs",
-          "url": "https://www.nikkei.com/paper/20261224M101/L830000/article/DGXZQOCC111HF0R11C26A2000000"
+          "title": "Mayoral election held together with 'children's election'; adult awareness also sparked, Koganei City, Tokyo",
+          "url": "https://www.nikkei.com/paper/20261225M101/L830000/article/DGXZQOCC281B10Y6A121C2000000"
         },
         {
-          "title": "International student leaders bridge communities and foreigners, initiative in Kobe's Hyogo Ward",
-          "url": "https://www.nikkei.com/paper/20261224M101/L830000/article/DGXZQOUF162KV0W6A211C2000000"
+          "title": "Tohoku Expressway Hasuda SA attracts buses and bicycles; infrastructure supporting daily shopping",
+          "url": "https://www.nikkei.com/paper/20261225M101/L830000/article/DGXZQOCC0820G0Y6A201C2000000"
         },
         {
-          "title": "Tokyo Metropolitan Government discusses administrative oversight of private crematoriums; interim report indicates need for legal reform",
-          "url": "https://www.nikkei.com/paper/20261224M101/L830000/article/DGXZQOCC2329J0T21C26A2000000"
+          "title": "'Yocchan Squid' manufacturer acquired by Shoko Chukin Bank Group; business succession support",
+          "url": "https://www.nikkei.com/paper/20261225M101/L830000/article/DGXZQOCC245000U6A221C2000000"
         },
         {
-          "title": "Tokyo Metropolitan Government prepares for large-scale flooding in eastern lowlands; formulates wide-area evacuation procedures",
-          "url": "https://www.nikkei.com/paper/20261224M101/L830000/article/DGXZQOCC235BO0T21C26A2000000"
+          "title": "Yamanashi wine characteristics viewable by holding smartphone over bottle; city and 4 wineries collaborate",
+          "url": "https://www.nikkei.com/paper/20261225M101/L830000/article/DGXZQOCC210SA0R21C26A2000000"
         },
         {
-          "title": "Bank of Japan maintains December economic assessment for Yamanashi; downgrades personal consumption",
-          "url": "https://www.nikkei.com/paper/20261224M101/L830000/article/DGXZQOCC236QI0T21C26A2000000"
+          "title": "Tokyo international art exhibition closes with 245,000 visitors after 72-day run in waterfront area",
+          "url": "https://www.nikkei.com/paper/20261225M101/L830000/article/DGXZQOCC239DJ0T21C26A2000000"
         },
         {
-          "title": "\"Large Roof Ring\" used as roofing material; Shimizu Corporation opens construction site of Yokohama Horticultural Expo exhibition hall",
-          "url": "https://www.nikkei.com/paper/20261224M101/L830000/article/DGXZQOCC232A70T21C26A2000000"
+          "title": "Rikkyo University offers 100-yen breakfast with company briefings, modeled after Saitama University initiative",
+          "url": "https://www.nikkei.com/paper/20261225M101/L830000/article/DGXZQOCC217X90R21C26A2000000"
         },
         {
-          "title": "Chiba Bank and Chiba Kogyo Bank shareholders approve merger; \"Chiba FG\" to launch April 2027",
-          "url": "https://www.nikkei.com/paper/20261224M101/L830000/article/DGXZQOCC2164R0R21C26A2000000"
+          "title": "Kanto Bureau of Economy, Trade and Industry holds support event for zebra companies in Tokyo with Japan Policy Finance Corporation",
+          "url": "https://www.nikkei.com/paper/20261225M101/L830000/article/DGXZQOCC118GI0R11C26A2000000"
+        },
+        {
+          "title": "Genki GDC opens onigiri specialty shop in Tokyo, selling point: affordable prices and larger portions",
+          "url": "https://www.nikkei.com/paper/20261225M101/L830000/article/DGXZQOCC23CEE0T21C26A2000000"
         }
       ]
     },
@@ -606,68 +601,52 @@
       "name": "Sports",
       "articles": [
         {
-          "title": "Arima Kinen crowded with contenders; 9 Grade 1 horses entered, foreign horses participate for first time",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH201EK0Q6A221C2000000"
+          "title": "Pro baseball current player draft shows limited progress in activating transfers; no second-round picks in fifth edition",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH1194L0R11C26A1000000"
         },
         {
-          "title": "Emperor's Cup Soccer: Kashiwa, Yokohama FC advance to semifinals",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH23BT00T21C26A2000000"
+          "title": "Sugano Tomoyuki returns to Giants after 3-season absence; 158 wins in Japan and US, restart under new Matsui Hideki regime",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH233GM0T21C26A2000000"
         },
         {
-          "title": "Kashiwa Reysol's Yoshiho Koizumi shines; skillful strike brings light to scoreless team over three matches",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH23BXY0T21C26A2000000"
+          "title": "Former Giants manager Abe Shinnosuke returns to team in new executive role in personnel department",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQOKC241I70U6A221C2000000"
         },
         {
-          "title": "Yokohama FC united, wins \"derby\" with aggressive soccer; advances to semifinals for first time",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH23BLJ0T21C26A2000000"
+          "title": "Toshjishi Kazuo elected new chairman of Rugby League One; aims to enhance spectating environment",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH169H00W6A211C2000000"
         },
         {
-          "title": "Kashima Antlers advance to Emperor's Cup semifinals with convincing victory; Leo Ceará scores opening goal",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQOUD23BTY0T21C26A2000000"
+          "title": "Rugby League One posts operating revenue of 3.8 billion yen; distribution rights increase revenue by 300 million yen",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH24AN40U6A221C2000000"
         },
         {
-          "title": "2027 men's golf J-Tour: 23 tournaments with 2 additions and 2 reductions",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH230YQ0T21C26A2000000"
+          "title": "All Japan Figure Skating Championship opens on 25th; women's competition features rematch of three GP Final medalists",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH233G40T21C26A2000000"
         },
         {
-          "title": "SoftBank's Ryoya Kurihara renews contract at 450 million yen; 5-year variable-pay deal",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH239O90T21C26A2000000"
+          "title": "Yokohama F. Marinos, living embodiment of corporate social contribution activities",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH2324L0T21C26A2000000"
         },
         {
-          "title": "Lotte's Toshiya Sato renews at 120 million yen; number 22 \"very honored\"",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH2367V0T21C26A2000000"
+          "title": "Croix du Nord draws gate 1, position 1 for Arima Kinen horse racing; post positions determined",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH236HZ0T21C26A2000000"
         },
         {
-          "title": "Pitcher development prowess; origin lies in Japan's unique \"soil\"",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQOCD171FR0X11C26A2000000"
+          "title": "Yoshida Arashi advances to finals in men's freestyle 97kg; All Japan Wrestling Championship opens",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH249EA0U6A221C2000000"
         },
         {
-          "title": "Boxer Kazuto Ioka fights comeback bout on 31st \"with resolve\"; training camp shows promise",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH2377G0T21C26A2000000"
+          "title": "Wrestler Tsune Yukako returns to finals after childbirth and setback; women's 59kg division",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH247WE0U6A221C2000000"
         },
         {
-          "title": "Women's basketball powerhouse high school coach commits violence; two-year ban on credentials, verbal abuse also cited",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQOKC22BX50S6A221C2000000"
+          "title": "Hachimura Rui scores 12 points as Nuggets win second straight; NBA professional basketball",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH248CM0U6A221C2000000"
         },
         {
-          "title": "Fukui University of Technology Fukui advances to second round; high school basketball championship opens",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH23B100T21C26A2000000"
-        },
-        {
-          "title": "Wakamotoharu resumes training after returning to ozeki; still frustrated after playoff loss",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH2376J0T21C26A2000000"
-        },
-        {
-          "title": "LA Olympics qualifying tournament costs 7.5 billion yen for Tokyo hosting; 4 sports including skateboarding",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQODH23AJK0T21C26A2000000"
-        },
-        {
-          "title": "NBA approves Las Vegas new team; 31st franchise to begin 2029-30 season",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQOKC231EO0T21C26A2000000"
-        },
-        {
-          "title": "Male tennis: Akira Santillan receives 7-year ban; doping violation",
-          "url": "https://www.nikkei.com/paper/20261224M101/UU80000/article/DGXZQOKC22CFS0S6A221C2000000"
+          "title": "Ohkastu Gakuen advances to third round; day 2 of national high school basketball championship",
+          "url": "https://www.nikkei.com/paper/20261225M101/UU80000/article/DGXZQODH248I60U6A221C2000000"
         }
       ]
     }
